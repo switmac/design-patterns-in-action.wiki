@@ -1,0 +1,1 @@
+This will contain the different scrum ceremonies.
