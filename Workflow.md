@@ -1,0 +1,1 @@
+This will contain the process on how we go about our daily tasks
