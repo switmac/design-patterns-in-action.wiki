@@ -1,1 +1,13 @@
-This will contain the different scrum ceremonies.
+## Agile Scrum Ceremonies 
+
+### Backlog Refinement
+## ### 
+
+
+### Sprint Planning
+
+
+
+### Sprint Retrospective
+This can be scheduled after the sprint closes.
+
