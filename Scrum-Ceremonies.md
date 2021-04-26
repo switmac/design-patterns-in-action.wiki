@@ -1,7 +1,8 @@
 ## Agile Scrum Ceremonies 
 
+
 ### Backlog Refinement
-## ### 
+
 
 
 ### Sprint Planning
