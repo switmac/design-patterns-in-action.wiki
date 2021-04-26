@@ -8,7 +8,7 @@ If you are new here, please navigation thru the headers to find the areas that y
  
 
 ### Development
-[Setting up local environment] https://github.com/switmac/design-patterns-in-action/wiki/Onboarding
+[Setting up local environment](https://github.com/switmac/design-patterns-in-action/wiki/Onboarding)
 
 
 ### Processes
