@@ -12,4 +12,5 @@ If you are new here, please navigation thru the headers to find the areas that y
 
 
 ### Processes
+[We are Scrum Agile](https://github.com/switmac/design-patterns-in-action/wiki/We-are-Scrum-Agile)
 [History of Agile](https://www.atlassian.com/agile/manifesto)
