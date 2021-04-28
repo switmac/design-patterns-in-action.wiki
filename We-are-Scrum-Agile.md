@@ -43,7 +43,7 @@ How does Scrum works?
 
 
 
-References 
-https://blog.trello.com/beginners-guide-scrum-and-agile-project-management
-https://www.atlassian.com/agile/manifesto
+References  
+https://blog.trello.com/beginners-guide-scrum-and-agile-project-management  
+https://www.atlassian.com/agile/manifesto  
 
