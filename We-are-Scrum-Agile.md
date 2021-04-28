@@ -34,6 +34,18 @@ There are also other frameworks that implements the Agile philosophy among these
 ![scrum-cycle](https://h3z6m7w4.rocketcdn.me/wp-content/uploads/2020/06/Scrum-process-schema-EN-small.png)   
 
 How does Scrum works?
+```
+Scrum has go thru iterative ceremonies. 
+These ceremonies are handled by the Scrum Master and participated by the Product Owner,  Development team and QAs.   
+  
+  
+At the beginning a backlog of task from the Product Owner is determined.  
+Each of these tasks will be evaluated, scrutinize and discussed for the requirements and scope needed in order for the task to be completed.   
+  
+When a task is deemed as ready this can now be included in the sprint backlog depending of its priority.   
+The Definition of Ready here is that all requirements are provided, scope has been determined  
+and any blockers, issues, prerequisites and scenarios has been identified and is resolvable.  
+```
 
 
 [Roles and Responsibilties](https://github.com/switmac/design-patterns-in-action/wiki/Scrum-Roles-and-Responsibilities)  
